@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Cutco kitchen cutlery and professional demonstrations. Independent Sales Representative Ronan Westlund brings American-made quality to your kitchen.">
+    <meta name="keywords" content="Cutco, kitchen knives, cutlery, sales representative, demonstrations, chef knives, American made">
+    <meta name="author" content="Ronan Westlund">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta property="og:title" content="Ronan Westlund | Cutco Sales Representative">
+    <meta property="og:description" content="Premium Kitchen Cutlery. Personalized Demonstrations.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=630&fit=crop">
+    <meta property="og:type" content="business.business">
+    <title>Ronan Westlund | Cutco Sales Representative | Premium Kitchen Cutlery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #1a1a1a;
+            --white: #ffffff;
+            --silver: #c0c0c0;
+            --dark-red: #8b0000;
+            --light-gray: #f5f5f5;
+            --text-dark: #2a2a2a;
+            --accent-red: #a00000;
+            --border-light: #e8e8e8;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            letter-spacing: -0.5px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3.5rem);
+        }
+
+        h2 {
+            font-size: clamp(1.75rem, 6vw, 2.75rem);
+        }
+
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        /* Container & Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .grid-2 {
+            grid-template-columns: 1fr;
+        }
+
+        @media (min-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .grid-3 {
+            grid-template-columns: 1fr;
+        }
+
+        @media (min-width: 576px) {
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .grid-5 {
+            grid-template-columns: 1fr;
+        }
+
+        @media (min-width: 576px) {
+            .grid-5 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .grid-5 {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background-color: var(--dark-red);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-red);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(139, 0, 0, 0.3);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background-color: var(--black);
+            color: var(--white);
+            border: 2px solid var(--dark-red);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--dark-red);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-large {
+            padding: 1.25rem 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: var(--silver);
+        }
+
+        .logo span {
+            color: var(--dark-red);
+        }
+
+        nav {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                display: flex;
+                gap: 2rem;
+                list-style: none;
+            }
+
+            nav a {
+                color: var(--white);
+                text-decoration: none;
+                font-weight: 500;
+                transition: color 0.3s ease;
+                font-size: 0.95rem;
+            }
+
+            nav a:hover {
+                color: var(--silver);
+            }
+        }
+
+        .mobile-menu-btn {
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            padding: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        .hamburger {
+            width: 25px;
+            height: 2px;
+            background-color: var(--white);
+            border-radius: 1px;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.85) 0%, rgba(139, 0, 0, 0.1) 100%), url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=800&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.3) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: var(--dark-red);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            animation: slideInDown 0.8s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 10vw, 4rem);
+            margin-bottom: 0.5rem;
+            animation: slideInUp 0.8s ease 0.1s both;
+        }
+
+        .hero-title {
+            font-size: clamp(1.25rem, 5vw, 2rem);
+            color: var(--silver);
+            margin-bottom: 1.5rem;
+            animation: slideInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-headline {
+            font-size: clamp(1.1rem, 4vw, 1.5rem);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            color: #e8e8e8;
+            animation: slideInUp 0.8s ease 0.3s both;
+        }
+
+        .hero-cta {
+            animation: slideInUp 0.8s ease 0.4s both;
+        }
+
+        @media (min-width: 768px) {
+            .hero {
+                background-attachment: scroll;
+            }
+        }
+
+        /* Sticky Call Button */
+        .sticky-call-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 50;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            background-color: var(--dark-red);
+            color: var(--white);
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            animation: slideInRight 0.6s ease;
+        }
+
+        .sticky-call-btn:hover {
+            background-color: var(--accent-red);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 30px rgba(139, 0, 0, 0.5);
+        }
+
+        .sticky-call-btn:active {
+            transform: translateY(-1px);
+        }
+
+        @media (max-width: 640px) {
+            .sticky-call-btn {
+                bottom: 1rem;
+                right: 1rem;
+                padding: 0.9rem 1.2rem;
+                font-size: 0.95rem;
+            }
+
+            .sticky-call-btn span {
+                display: none;
+            }
+
+            .sticky-call-btn::before {
+                content: '📞';
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 0;
+        }
+
+        @media (max-width: 640px) {
+            section {
+                padding: 3rem 0;
+            }
+        }
+
+        .section-light {
+            background-color: var(--light-gray);
+        }
+
+        .section-dark {
+            background-color: var(--black);
+            color: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-light .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -0.75rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--dark-red);
+            border-radius: 2px;
+        }
+
+        .section-dark .section-title h2 {
+            color: var(--silver);
+        }
+
+        .section-dark .section-title h2::after {
+            background-color: var(--dark-red);
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-top: 1rem;
+        }
+
+        .section-dark .section-title p {
+            color: var(--silver);
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .about-image {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text h3 {
+            color: var(--dark-red);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .about-text h3:first-child {
+            margin-top: 0;
+        }
+
+        .about-text ul {
+            list-style: none;
+            margin: 1rem 0;
+        }
+
+        .about-text li {
+            padding-left: 1.75rem;
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        .about-text li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--dark-red);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* Features Section */
+        .feature-card {
+            background-color: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 3px solid var(--dark-red);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(139, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .feature-card h3 {
+            color: var(--black);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Demonstrations Section */
+        .demo-section {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(139, 0, 0, 0.2) 100%);
+        }
+
+        .demo-content {
+            text-align: center;
+        }
+
+        .demo-content h2 {
+            color: var(--silver);
+            margin-bottom: 1.5rem;
+        }
+
+        .demo-content p {
+            color: #e8e8e8;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .demo-benefits {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .demo-benefit {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .demo-benefit-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .demo-benefit p {
+            color: #e8e8e8;
+            margin: 0;
+        }
+
+        /* Products Section */
+        .product-card {
+            background-color: var(--white);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(139, 0, 0, 0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background-color: var(--light-gray);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-info h3 {
+            color: var(--black);
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+        }
+
+        .product-info p {
+            color: #666;
+            font-size: 0.95rem;
+            flex-grow: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-cta {
+            margin-top: auto;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: var(--black);
+            color: var(--white);
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info h2 {
+            color: var(--silver);
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            display: grid;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-detail {
+            background-color: rgba(139, 0, 0, 0.1);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            border-left: 3px solid var(--dark-red);
+        }
+
+        .contact-detail h3 {
+            color: var(--silver);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-detail p {
+            color: #e8e8e8;
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .contact-cta {
+            margin-top: 3rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a0a;
+            color: var(--silver);
+            padding: 3rem 0 1.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--dark-red);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--silver);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--dark-red);
+        }
+
+        .footer-bottom {
+            color: #666;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+
+        .text-red {
+            color: var(--dark-red);
+        }
+
+        .mt-2 {
+            margin-top: 2rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 2rem;
+        }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 640px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            section {
+                padding: 2.5rem 0;
+            }
+
+            .hero {
+                min-height: 80vh;
+            }
+
+            .hero-content {
+                padding: 1rem;
+            }
+
+            .section-title {
+                margin-bottom: 2rem;
+            }
+
+            .feature-card {
+                padding: 2rem 1.5rem;
+            }
+
+            .product-card {
+                margin-bottom: 1rem;
+            }
+
+            .grid-5 {
+                gap: 1rem;
+            }
+
+            .contact-details {
+                gap: 1rem;
+            }
+
+            .contact-detail {
+                padding: 1rem;
+            }
+
+            .sticky-call-btn {
+                width: 60px;
+                height: 60px;
+                justify-content: center;
+            }
+        }
+
+        /* Tablet Adjustments */
+        @media (min-width: 641px) and (max-width: 1023px) {
+            section {
+                padding: 3rem 0;
+            }
+
+            .hero-headline {
+                margin-bottom: 1.5rem;
+            }
+
+            .grid-5 {
+                gap: 1.5rem;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #111;
+                color: #e8e8e8;
+            }
+
+            .about-text h3,
+            .feature-card h3 {
+                color: var(--silver);
+            }
+
+            .about-text p,
+            .feature-card p {
+                color: #999;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Sticky Call Button -->
+    <a href="tel:3202241451" class="sticky-call-btn" title="Call Ronan">
+        <span>☎ 320-224-1451</span>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    Ronan<span>Cutco</span>
+                </div>
+                <nav id="nav-menu">
+                    <a href="#about">About</a>
+                    <a href="#features">Features</a>
+                    <a href="#demonstrations">Demos</a>
+                    <a href="#products">Products</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Premium Cutco Cutlery</div>
+            <h1>Ronan Westlund</h1>
+            <p class="hero-title">Independent Cutco Sales Representative</p>
+            <p class="hero-headline">Premium Kitchen Cutlery. Personalized Demonstrations.</p>
+            <div class="hero-cta">
+                <a href="tel:3202241451" class="btn btn-primary btn-large">Call or Text 320-224-1451</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-light" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Cutco?</h2>
+                <p>Trusted by millions of home cooks and professionals worldwide</p>
+            </div>
+
+            <div class="about-content grid-2">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1593618998160-e34014e67546?w=600&h=600&fit=crop" alt="Premium Cutco knives in action">
+                </div>
+                <div class="about-text">
+                    <h3>Superior Quality Meets Exceptional Value</h3>
+                    <p>Cutco cutlery is engineered for performance, comfort, and durability. Each blade is precision-crafted to stay sharp longer, making food preparation easier and more enjoyable.</p>
+
+                    <h3>What Makes Cutco Special:</h3>
+                    <ul>
+                        <li>American-made quality with proven performance</li>
+                        <li>Forever Guarantee—if it ever breaks or wears out, we replace it free*</li>
+                        <li>Ergonomic design for comfort and safety</li>
+                        <li>Dishwasher safe for convenient cleaning</li>
+                        <li>Professional-grade performance for home cooks</li>
+                        <li>Wide selection of knives and kitchen accessories</li>
+                    </ul>
+
+                    <p><em style="color: #666; font-size: 0.9rem;">*Excludes normal wear and customer negligence</em></p>
+
+                    <div class="mt-2">
+                        <a href="#contact" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-dark" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Key Advantages</h2>
+                <p>What sets Cutco apart from the competition</p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="feature-card">
+                    <span class="feature-icon">🇺🇸</span>
+                    <h3>American-Made Quality</h3>
+                    <p>Manufactured in the USA with the highest standards of craftsmanship and quality control.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">♾️</span>
+                    <h3>Forever Guarantee</h3>
+                    <p>Every Cutco knife comes with our exclusive Forever Guarantee. If it breaks, we replace it—free.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">👨‍🍳</span>
+                    <h3>Professional Performance</h3>
+                    <p>Edge-retention technology keeps blades sharp longer. Perfect for both home cooking and professional use.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">💎</span>
+                    <h3>Premium Materials</h3>
+                    <p>High-carbon stainless steel blades with comfortable, contoured handles designed for extended use.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <h3>Personalized Recommendations</h3>
+                    <p>I'll help you find the perfect knives and accessories for your specific cooking style and needs.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">✨</span>
+                    <h3>Customer Service</h3>
+                    <p>Dedicated support and guidance from your local Cutco representative. Your satisfaction is guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demonstrations Section -->
+    <section class="section-dark demo-section" id="demonstrations">
+        <div class="container">
+            <div class="demo-content">
+                <h2>Free Online Demonstrations</h2>
+                <p>Experience the Cutco difference firsthand with a personalized demonstration tailored to your needs and cooking style.</p>
+
+                <div class="demo-benefits">
+                    <div class="demo-benefit">
+                        <div class="demo-benefit-icon">📱</div>
+                        <div>
+                            <p><strong>Virtual & In-Person:</strong> Choose what works best for your schedule and preferences.</p>
+                        </div>
+                    </div>
+
+                    <div class="demo-benefit">
+                        <div class="demo-benefit-icon">🎁</div>
+                        <div>
+                            <p><strong>No Obligation:</strong> Explore our products with no pressure to purchase.</p>
+                        </div>
+                    </div>
+
+                    <div class="demo-benefit">
+                        <div class="demo-benefit-icon">🔪</div>
+                        <div>
+                            <p><strong>See It In Action:</strong> Watch how Cutco handles everyday cutting tasks with ease.</p>
+                        </div>
+                    </div>
+
+                    <div class="demo-benefit">
+                        <div class="demo-benefit-icon">💬</div>
+                        <div>
+                            <p><strong>Expert Guidance:</strong> Get personalized recommendations based on your cooking needs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-2">
+                    <a href="tel:3202241451" class="btn btn-primary btn-large">Schedule Your Free Demonstration</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section-light" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Premium Cutco cutlery and kitchen accessories for every need</p>
+            </div>
+
+            <div class="grid grid-5">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1610086134662-5e2f3664fe5a?w=400&h=300&fit=crop" alt="Chef Knives">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chef Knives</h3>
+                        <p>Versatile, sharp, and perfectly balanced. Ideal for chopping, slicing, and mincing a wide variety of ingredients.</p>
+                        <div class="product-cta">
+                            <a href="#contact" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578720643209-c79b15cfb2ba?w=400&h=300&fit=crop" alt="Santoku Knives">
+                    </div>
+                    <div class="product-info">
+                        <h3>Santoku Knives</h3>
+                        <p>Japanese-inspired design with a straighter blade. Perfect for precision slicing and vegetable work.</p>
+                        <div class="product-cta">
+                            <a href="#contact" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1563394372-b22894a2d310?w=400&h=300&fit=crop" alt="Steak Knife Sets">
+                    </div>
+                    <div class="product-info">
+                        <h3>Steak Knife Sets</h3>
+                        <p>Serrated edges for effortless cutting through cooked meat. Perfect for dinner service and entertaining.</p>
+                        <div class="product-cta">
+                            <a href="#contact" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400&h=300&fit=crop" alt="Kitchen Shears">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kitchen Shears</h3>
+                        <p>Multi-functional cutting tool for herbs, poultry, and more. A must-have addition to any kitchen.</p>
+                        <div class="product-cta">
+                            <a href="#contact" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28974275c87?w=400&h=300&fit=crop" alt="Kitchen Accessories">
+                    </div>
+                    <div class="product-info">
+                        <h3>Accessories</h3>
+                        <p>Cutting boards, sharpeners, and more. Complete your Cutco collection with premium kitchen tools.</p>
+                        <div class="product-cta">
+                            <a href="#contact" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p style="color: #999; margin-top: 1rem;">Ready to experience the Cutco difference? Contact me for a free consultation or demonstration.</p>
+            </div>
+
+            <div class="contact-details">
+                <div class="contact-detail">
+                    <h3>📞 Phone</h3>
+                    <p><a href="tel:3202241451" style="color: #e8e8e8; text-decoration: none;">320-224-1451</a></p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>🌍 Service Area</h3>
+                    <p>Online / Nationwide</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>⏰ Availability</h3>
+                    <p>Call or text to schedule your demonstration</p>
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <a href="tel:3202241451" class="btn btn-primary btn-large btn-full">Call or Text 320-224-1451</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ronan Westlund | Independent Cutco Sales Representative | Nationwide | <a href="tel:3202241451" style="color: var(--dark-red); text-decoration: none;">320-224-1451</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll behavior (enhanced support for older browsers)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('nav-menu');
+                    if (mobileMenu.style.display === 'flex') {
+                        mobileMenu.style.display = 'none';
+                    }
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            if (navMenu.style.display === 'flex') {
+                navMenu.style.display = 'none';
+            } else {
+                navMenu.style.display = 'flex';
+                navMenu.style.position = 'absolute';
+                navMenu.style.flexDirection = 'column';
+                navMenu.style.top = '100%';
+                navMenu.style.left = '0';
+                navMenu.style.right = '0';
+                navMenu.style.backgroundColor = 'var(--black)';
+                navMenu.style.padding = '1rem';
+                navMenu.style.gap = '1rem';
+                navMenu.style.borderBottom = '1px solid var(--dark-red)';
+                navMenu.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+                navMenu.style.zIndex = '99';
+            }
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('header')) {
+                navMenu.style.display = 'none';
+            }
+        });
+
+        // Highlight active nav link
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('nav a').forEach(link => {
+                link.style.color = 'var(--white)';
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.style.color = 'var(--silver)';
+                }
+            });
+        });
+
+        // Sticky call button visibility (hide on very small screens in landscape)
+        function updateStickyButton() {
+            const stickyBtn = document.querySelector('.sticky-call-btn');
+            if (window.innerHeight < 500) {
+                stickyBtn.style.opacity = '0.7';
+            } else {
+                stickyBtn.style.opacity = '1';
+            }
+        }
+
+        window.addEventListener('resize', updateStickyButton);
+        updateStickyButton();
+
+        // Performance: Lazy load images on scroll
+        if ('IntersectionObserver' in window) {
+            const images = document.querySelectorAll('img');
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.style.opacity = '1';
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => {
+                img.style.opacity = '0';
+                img.style.transition = 'opacity 0.3s ease';
+                imageObserver.observe(img);
+            });
+        }
+
+        // Add analytics event tracking (optional - uncomment to use)
+        /*
+        function trackEvent(eventName, eventData) {
+            if (window.gtag) {
+                gtag('event', eventName, eventData);
+            }
+        }
+
+        document.querySelector('.btn-primary').addEventListener('click', () => {
+            trackEvent('cta_click', { 'button': 'primary_cta' });
+        });
+        */
+
+        // Cookie consent notice (optional - uncomment to use)
+        /*
+        function showCookieConsent() {
+            const consent = localStorage.getItem('cookie-consent');
+            if (!consent) {
+                const banner = document.createElement('div');
+                banner.style.cssText = `
+                    position: fixed;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    background: var(--black);
+                    color: var(--white);
+                    padding: 1rem;
+                    text-align: center;
+                    z-index: 1000;
+                    border-top: 2px solid var(--dark-red);
+                `;
+                banner.innerHTML = `
+                    <p>We use cookies to enhance your experience. By continuing, you accept our use of cookies.</p>
+                    <button onclick="localStorage.setItem('cookie-consent', 'true'); this.parentElement.remove();" class="btn btn-primary" style="margin-top: 0.5rem;">Accept</button>
+                `;
+                document.body.appendChild(banner);
+            }
+        }
+        showCookieConsent();
+        */
+    </script>
+</body>
+</html>
